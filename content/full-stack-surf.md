@@ -122,8 +122,6 @@ The second prompt names the **file**, the **behavior**, and the **tools**. That'
 
 Before we build, let's see the whole machine. A full-stack app is **five pieces that talk to each other**. Understanding this picture is the single most useful thing in this workshop — every later step is just building one of these boxes.
 
-![Architecture](assets/architecture.png)
-
 ```
   Your phone / browser
         │
@@ -668,6 +666,8 @@ Time for your first real **API endpoints** — backend URLs the frontend calls t
 ### What you should see
 
 Log in, open `/settings`: a form pre-filled with your defaults. Change a threshold, save, reload — it persists. You just did a full round trip: browser → API route → database → back. That's the backend working.
+
+![The settings screen — push notifications and your preferred surf conditions](assets/settings.png)
 
 ### Going deeper: what is a REST API route?
 

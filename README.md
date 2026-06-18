@@ -33,7 +33,7 @@ template/template.js       runtime: builds cover + lessons from course data
 data/course-data.js        course metadata (units, lessons, colors, slug)
 content/full-stack-surf.md lesson bodies, split by <!-- slug: NN --> markers
 PREREQUISITES.md           what students set up before the workshop
-assets/                    logo, hero, architecture/finished-app images
+assets/                    logo.png, final.png (dashboard), settings.png
 ```
 
 The delivery engine (`template/`) is copied verbatim from `surf-api-course`
@@ -50,9 +50,10 @@ order in sync with the lessons in `course-data.js`.
   `data/course-data.js`, then add/move the matching `<!-- slug: NN -->` chunk
   in `content/full-stack-surf.md`. Counts and order must match.
 - **Re-theme:** change `accent` / `acc2` in `data/course-data.js`.
-- **Assets:** `final.png` and `architecture.png` are placeholders (the Agüita
-  gradient logo) — replace them with a real screenshot of the finished app and
-  a real architecture diagram before publishing.
+- **Assets:** `final.png` (the dashboard screenshot, used on the cover and in
+  lesson 1) and `settings.png` (the `/settings` screenshot, used in lesson 11)
+  are real captures of `surf-api-legacy`. The architecture is shown as an ASCII
+  diagram inside lesson 4 — no image needed.
 
 ## The course outline
 

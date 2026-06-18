@@ -6,7 +6,7 @@ window.COURSE = {
   "accent": "#5184a8",
   "acc2": "#e7eef3",
   "authors": "Nicola Gasparro & Vicente Matus",
-  "heroImage": "assets/hero.png",
+  "heroImage": "assets/final.png",
   "pdfUrl": "",
   "welcome": "Go beyond a static page: build a real <strong>full-stack app</strong> — a live ocean dashboard for <strong>La Cícer Beach</strong> that sends you a <strong>push notification</strong> when it's a good time to surf. Next.js + Supabase + Web Push, all written with <strong>Claude Code</strong>. You'll build the frontend, the database, the API, the login, and a daily robot that checks the waves for you. Agüita House · Sustainability Lab · Las Palmas de Gran Canaria.",
   "units": [
